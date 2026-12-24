@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+div{
+  @apply bg-black text-white h-screen text-center
+}
